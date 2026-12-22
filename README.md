@@ -1,8 +1,14 @@
-# Débora Melamed
+# Debora Melamed
 
-I'm a third-year Digital Technology student at **Universidad Torcuato Di Tella**. My interests span software engineering, artificial intelligence, and data science.
+[View my portfolio](https://dmelamed1.github.io/)
 
-I like building software and testing the assumptions behind it. In one project, that meant looking beyond how often a model recognized a product and asking how much a shopper would actually pay.
+I’m a third-year Digital Technology student at **Universidad Torcuato Di Tella** interested in software engineering, artificial intelligence, and data science.
+
+What I enjoy most about my degree is moving between programming, statistics, design, and business. Each gives me a different way to think about the same problem.
+
+I’m curious about how people make decisions and how software can help them weigh their options. When I’m learning something new, I like to build a small prototype, see where it falls short, and talk through the results with others.
+
+I’m looking for an internship or junior role where I can learn from experienced teammates and help build software that puts data and machine learning to practical use.
 
 ## Selected projects
 
@@ -32,7 +38,9 @@ What would you keep at home if you could borrow everyday objects on demand? This
 
 ## Technical skills
 
-- **Languages** · Python, JavaScript, SQL
-- **Web development** · FastAPI, SQLite, HTML, CSS
-- **Data analysis** · pandas, NumPy, Matplotlib, scikit-learn
-- **Machine learning and vision** · PyTorch, XGBoost, OpenCV, YOLO
+- **Programming & web** · Python, JavaScript, SQL, HTML, CSS
+- **Frameworks & libraries** · FastAPI, PyTorch, scikit-learn, OpenCV
+- **Tools & databases** · Git, GitHub, Jupyter Notebook, SQLite, Roboflow
+- **Artificial intelligence** · Computer vision with YOLO, convolutional neural networks, gradient boosting with XGBoost and LightGBM
+- **Data analysis** · Exploratory analysis with pandas and NumPy, visualization with Matplotlib and seaborn, Monte Carlo simulation
+- **Optimization** · Linear and mixed-integer programming in ZIMPL for production and inventory planning
