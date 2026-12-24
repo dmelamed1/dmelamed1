@@ -2,7 +2,7 @@
 
 [View my portfolio](https://dmelamed1.github.io/)
 
-I’m a third-year Digital Technology student at **Universidad Torcuato Di Tella** interested in software engineering, artificial intelligence, and data science.
+I’m entering my final year of Digital Technology at **Universidad Torcuato Di Tella** and expect to graduate in December 2027. My interests include software engineering, artificial intelligence, and data science.
 
 What I enjoy most about my degree is moving between programming, statistics, design, and business. Each gives me a different way to think about the same problem.
 
@@ -38,7 +38,7 @@ What would you keep at home if you could borrow everyday objects on demand? This
 
 ## Technical skills
 
-- **Programming & web** · Python, JavaScript, SQL, HTML, CSS
+- **Programming & web** · Python, JavaScript, HTML, CSS, basic SQL (SQLite)
 - **Frameworks & libraries** · FastAPI, PyTorch, scikit-learn, OpenCV
 - **Tools & databases** · Git, GitHub, Jupyter Notebook, SQLite, Roboflow
 - **Artificial intelligence** · Computer vision with YOLO, convolutional neural networks, gradient boosting with XGBoost and LightGBM
